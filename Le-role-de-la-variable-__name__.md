@@ -1,4 +1,4 @@
-# Explication de la ligne de code `if __name__ == "__main__":`
+# `if __name__ == "__main__":` explication
 
 La variable **__name__** est une variable spéciale de Python dont la valeur est automatiquement déterminée en fonction de la façon dont le code est exécuté.
 
